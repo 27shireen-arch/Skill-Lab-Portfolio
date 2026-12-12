@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shireen Tabassum | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="#home" class="logo">Shireen<span>.</span></a>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="hero section" id="home">
+        <div class="hero-content">
+            <p class="eyebrow">HELLO, I'M</p>
+            <h1>Shireen <span>Tabassum</span></h1>
+            <h2>Aspiring Data Analyst</h2>
+            <p>
+                B.E. Computer Science and Engineering student
+                specializing in Data Science, interested in technology,
+                problem-solving and data.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">View My Projects</a>
+                <a href="#contact" class="btn secondary-btn">Contact Me</a>
+            </div>
+        </div>
+
+        <div class="profile-area">
+            <div class="profile-image-placeholder">
+                <img id="profileImage" alt="Shireen Tabassum's profile photo">
+                <div class="photo-placeholder-text" id="photoPlaceholder">
+                    <span>ST</span>
+                    <p>Your Photo</p>
+                </div>
+            </div>
+
+            <label for="photoUpload" class="upload-btn">＋ Upload Photo</label>
+            <input type="file" id="photoUpload" accept="image/*" hidden>
+            <p class="photo-note">Choose a photo from your device</p>
+        </div>
+    </section>
+
+    <section class="section" id="about">
+        <div class="section-heading">
+            <p class="eyebrow">GET TO KNOW ME</p>
+            <h2>About Me</h2>
+        </div>
+
+        <div class="about-card">
+            <p>
+                I am a Computer Science and Engineering student specializing
+                in Data Science. I am interested in exploring how technology
+                and data can be used to solve real-world problems.
+            </p>
+            <p>
+                I enjoy learning new concepts, working on practical projects
+                and developing my technical skills. I am currently building
+                my knowledge in programming, web development and data analysis.
+            </p>
+        </div>
+    </section>
+
+    <section class="section" id="education">
+        <div class="section-heading">
+            <p class="eyebrow">MY ACADEMIC BACKGROUND</p>
+            <h2>Education</h2>
+        </div>
+
+        <div class="education-card">
+            <span class="card-label">CURRENTLY PURSUING</span>
+            <h3>Bachelor of Engineering</h3>
+            <h4>Computer Science and Engineering – Data Science</h4>
+            <p>Gopalan College of Engineering and Management</p>
+            <p>Bengaluru, Karnataka</p>
+        </div>
+    </section>
+
+    <section class="section" id="skills">
+        <div class="section-heading">
+            <p class="eyebrow">WHAT I'M LEARNING</p>
+            <h2>Technical Skills</h2>
+        </div>
+
+        <div class="skills-grid">
+            <div class="skill-card">Python</div>
+            <div class="skill-card">Java</div>
+            <div class="skill-card">C Programming</div>
+            <div class="skill-card">HTML</div>
+            <div class="skill-card">CSS</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">SQL</div>
+            <div class="skill-card">Data Analysis</div>
+            <div class="skill-card">Problem Solving</div>
+        </div>
+    </section>
+
+    <section class="section" id="projects">
+        <div class="section-heading">
+            <p class="eyebrow">WHAT I'VE WORKED ON</p>
+            <h2>Featured Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+
+            <article class="project-card">
+                <div class="project-number">01</div>
+                <span class="project-category">Embedded Systems</span>
+                <h3>ESP32 Medical Flashcard Project</h3>
+                <p>
+                    A physical flashcard-based learning project designed
+                    for medical students, using an ESP32 as part of the
+                    electronic system.
+                </p>
+                <div class="tech-tags">
+                    <span>ESP32</span>
+                    <span>Hardware</span>
+                    <span>Embedded Systems</span>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-number">02</div>
+                <span class="project-category">Java Application</span>
+                <h3>Student Attendance Management System</h3>
+                <p>
+                    A Java GUI application for managing student records,
+                    marking attendance, generating attendance reports
+                    and identifying students with low attendance.
+                </p>
+                <div class="tech-tags">
+                    <span>Java</span>
+                    <span>GUI</span>
+                    <span>Data Storage</span>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-number">03</div>
+                <span class="project-category">Web Development · In Development</span>
+                <h3>LocalConnect</h3>
+                <p>
+                    A local job portal designed to connect employers
+                    with workers, featuring an AI assistant and
+                    multilingual interaction support.
+                </p>
+                <div class="tech-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                    <span>AI Assistant</span>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="section objective-section">
+        <div class="objective-card">
+            <p class="eyebrow">MY CAREER GOAL</p>
+            <h2>Learning Today, Building Tomorrow.</h2>
+            <p>
+                My goal is to strengthen my technical foundation,
+                gain practical experience and grow towards a career
+                in data analytics and technology.
+            </p>
+        </div>
+    </section>
+
+    <section class="section" id="contact">
+        <div class="section-heading">
+            <p class="eyebrow">LET'S CONNECT</p>
+            <h2>Contact Me</h2>
+        </div>
+
+        <div class="contact-card">
+            <p>I'm open to learning opportunities and professional connections.</p>
+            <a href="mailto:27shireen@gmail.com">27shireen@gmail.com</a>
+            <a href="https://github.com/27shireen-arch" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+            <p class="linkedin-note">LinkedIn profile can be added here.</p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© <span id="year"></span> Shireen Tabassum. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
